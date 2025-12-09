@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Заголовок -->
+    <TextView
+        android:id="@+id/textWelcome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Game Library"
+        android:textSize="24sp"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="#6200EE"
+        android:textColor="#FFFFFF"/>
+
+    <!-- Панель кнопок вкладок -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <!-- Кнопка Все игры -->
+        <Button
+            android:id="@+id/btnAllGames"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="All Games"
+            android:background="#6200EE"
+            android:textColor="#FFFFFF"
+            android:enabled="false"
+            android:layout_marginEnd="4dp"/>
+
+        <!-- Кнопка Моя библиотека -->
+        <Button
+            android:id="@+id/btnMyLibrary"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="My Library"
+            android:background="#E0E0E0"
+            android:textColor="#000000"
+            android:layout_marginStart="4dp"/>
+
+    </LinearLayout>
+
+    <!-- Панель действий -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <!-- Кнопка добавления (только для админа) -->
+        <Button
+            android:id="@+id/btnAddGame"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add New Game"
+            android:background="#4CAF50"
+            android:textColor="#FFFFFF"
+            android:visibility="gone"
+            android:layout_marginEnd="8dp"/>
+
+        <!-- Кнопка выхода -->
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Logout"
+            android:background="#F44336"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+
+    <!-- Список игр -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerGames"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+</LinearLayout>

@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Game Library</string>
+
+    <!-- Для item_game.xml -->
+    <string name="image_game">Game image</string>
+    <string name="game_title">Game Title</string>
+    <string name="genre">Genre</string>
+    <string name="rating">Rating</string>
+    <string name="price">Price</string>
+
+    <!-- Для AuthActivity -->
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Register</string>
+    <string name="title_game_library">Game Library</string>
+
+    <!-- Для MainActivity -->
+    <string name="welcome_admin">Admin Panel</string>
+    <string name="welcome_user">Game Library</string>
+    <string name="btn_add_game">Add New Game</string>
+    <string name="btn_logout">Logout</string>
+</resources>
